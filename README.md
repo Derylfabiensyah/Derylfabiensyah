@@ -1,9 +1,4 @@
 # Halo semuanya! Saya Deryl Fabiensyah 👋
-
-<p align="left">
-  <img src="https://komarev.com/ghpvc/?username=Derylfabiensyah&color=blue&style=flat-square" alt="Derylfabiensyah" />
-</p>
-
 Saya seorang **Frontend Developer** yang passionate dalam membangun web modern dan interaktif. Saya senang mengeksplorasi teknologi baru dan menciptakan pengalaman digital yang menarik. Saat ini saya juga menempuh pendidikan di bidang Rekayasa Perangkat Lunak (RPL) di SMK Negeri 1 Cianjur.
 
 - 🚀 Saat ini bekerja sebagai Frontend Developer di **Demma Intelligence**.
@@ -40,15 +35,6 @@ Saya seorang **Frontend Developer** yang passionate dalam membangun web modern d
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white" alt="Figma" />
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
-</p>
-
----
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Derylfabiensyah&show_icons=true&theme=tokyonight&count_private=true" alt="Deryl's GitHub Stats" height="180px" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Derylfabiensyah&layout=compact&theme=tokyonight" alt="Top Languages" height="180px" />
 </p>
 
 ---

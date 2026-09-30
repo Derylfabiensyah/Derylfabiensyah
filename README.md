@@ -1,15 +1,15 @@
-# Halo semuanya! Saya Deryl Fabiensyah 👋
+# Halo semuanya! Saya Deryl Fabiensyah
 Saya seorang **Frontend Developer** yang passionate dalam membangun web modern dan interaktif. Saya senang mengeksplorasi teknologi baru dan menciptakan pengalaman digital yang menarik. Saat ini saya juga menempuh pendidikan di bidang Rekayasa Perangkat Lunak (RPL) di SMK Negeri 1 Cianjur.
 
-- 🚀 Saat ini bekerja sebagai Frontend Developer di **Demma Intelligence**.
-- 🛠️ Fokus pada pembuatan UI yang modern, responsif, dan performan menggunakan ekosistem React/Next.js.
-- 📫 Mari berkolaborasi! Hubungi saya di [derylfabien09@gmail.com](mailto:derylfabien09@gmail.com).
+-  Saat ini saya bagian dari **Demma Intelligence**.
+-  Fokus pada pembuatan UI yang modern, responsif, dan performan menggunakan ekosistem React/Next.js.
+-  Mari berkolaborasi! Hubungi saya di [derylfabien09@gmail.com](mailto:derylfabien09@gmail.com).
 
 ---
 
-### 🛠️ Skills & Technologies
+### Skills & Technologies
 
-#### 🌐 Frontend
+#### Frontend
 <p align="left">
   <img src="https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black" alt="React" />
   <img src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Next.js" />
@@ -21,7 +21,7 @@ Saya seorang **Frontend Developer** yang passionate dalam membangun web modern d
   <img src="https://img.shields.io/badge/Vite-646CFF?style=for-the-badge&logo=vite&logoColor=white" alt="Vite" />
 </p>
 
-#### 📱 Mobile & Backend
+#### Mobile & Backend
 <p align="left">
   <img src="https://img.shields.io/badge/Flutter-%2302569B.svg?style=for-the-badge&logo=Flutter&logoColor=white" alt="Flutter" />
   <img src="https://img.shields.io/badge/Dart-00C4B3?style=for-the-badge&logo=dart&logoColor=white" alt="Dart" />
@@ -29,7 +29,7 @@ Saya seorang **Frontend Developer** yang passionate dalam membangun web modern d
   <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" alt="Firebase" />
 </p>
 
-#### 🧰 Tools & Platforms
+#### Tools & Platforms
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />

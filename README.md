@@ -1,9 +1,10 @@
 # Halo semuanya! Saya Deryl Fabiensyah
 Saya seorang **Frontend Developer** yang passionate dalam membangun web modern dan interaktif. Saya senang mengeksplorasi teknologi baru dan menciptakan pengalaman digital yang menarik. Saat ini saya juga menempuh pendidikan di bidang Rekayasa Perangkat Lunak (RPL) di SMK Negeri 1 Cianjur.
 
--  Saat ini saya bagian dari **Demma Intelligence**.
--  Fokus pada pembuatan UI yang modern, responsif, dan performan menggunakan ekosistem React/Next.js.
--  Mari berkolaborasi! Hubungi saya di [derylfabien09@gmail.com](mailto:derylfabien09@gmail.com).
+- Portfolio: [derylfabiensyah.com](https://derylfabiensyah.com)
+- Saat ini saya bagian dari [Demma Intelligence](https://demmagence.biz.id).
+- Fokus pada pembuatan UI yang modern, responsif, dan performan menggunakan ekosistem React/Next.js.
+- Mari berkolaborasi! Hubungi saya di [derylfabien09@gmail.com](mailto:derylfabien09@gmail.com).
 
 ---
 

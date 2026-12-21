@@ -23,12 +23,12 @@
     },
     {
       "year": 2026,
-      "count": 2945
+      "count": 2954
     }
   ],
   "oss": {
     "opened": 101,
-    "merged": 98,
+    "merged": 99,
     "repoCount": 5,
     "top": [
       {
@@ -36,7 +36,7 @@
         "url": "https://github.com/ngahizie/kantin-fe",
         "owner": "ngahizie",
         "prs": 89,
-        "merged": 88
+        "merged": 89
       },
       {
         "name": "ngahizie/kantin-be",
@@ -92,19 +92,19 @@
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3020,
-    "commits": 2716,
+    "contributions": 3029,
+    "commits": 2723,
     "prs": 101,
     "issues": 21,
-    "reviews": 140,
+    "reviews": 142,
     "restricted": 1724
   },
   "recent": {
-    "contributions": 2945,
-    "commits": 2663,
+    "contributions": 2954,
+    "commits": 2670,
     "prs": 101,
     "issues": 15,
-    "reviews": 140,
+    "reviews": 142,
     "restricted": 1723,
     "days": [
       {
@@ -1934,16 +1934,16 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 26,
+        "contributionCount": 35,
         "weekday": 1
       }
     ],
     "languageWeights": [
       {
-        "weight": 322,
+        "weight": 325,
         "edges": [
           {
-            "size": 3184047,
+            "size": 3203517,
             "node": {
               "name": "TypeScript"
             }
@@ -2048,7 +2048,7 @@
         "weight": 44,
         "edges": [
           {
-            "size": 2793965,
+            "size": 2800065,
             "node": {
               "name": "Java"
             }
@@ -2115,15 +2115,8 @@
         ]
       },
       {
-        "weight": 23,
-        "edges": [
-          {
-            "size": 107109,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
+        "weight": 24,
+        "edges": []
       },
       {
         "weight": 23,
@@ -2500,6 +2493,29 @@
         ]
       },
       {
+        "weight": 6,
+        "edges": [
+          {
+            "size": 20532,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 13377,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 9884,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
         "weight": 4,
         "edges": [
           {
@@ -2541,29 +2557,6 @@
             "size": 9104,
             "node": {
               "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 21056,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 10827,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 6178,
-            "node": {
-              "name": "JavaScript"
             }
           }
         ]
@@ -2682,7 +2675,7 @@
             }
           },
           {
-            "size": 26932168,
+            "size": 26943524,
             "node": {
               "name": "C#"
             }
@@ -2694,7 +2687,7 @@
             }
           },
           {
-            "size": 1570145,
+            "size": 1570303,
             "node": {
               "name": "PowerShell"
             }
@@ -2845,14 +2838,7 @@
       },
       {
         "weight": 1,
-        "edges": [
-          {
-            "size": 107109,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
+        "edges": []
       },
       {
         "weight": 1,

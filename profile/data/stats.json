@@ -1,0 +1,3814 @@
+{
+  "login": "Derylfabiensyah",
+  "yearly": [
+    {
+      "year": 2021,
+      "count": 1
+    },
+    {
+      "year": 2022,
+      "count": 0
+    },
+    {
+      "year": 2023,
+      "count": 0
+    },
+    {
+      "year": 2024,
+      "count": 8
+    },
+    {
+      "year": 2025,
+      "count": 66
+    },
+    {
+      "year": 2026,
+      "count": 2936
+    }
+  ],
+  "oss": {
+    "opened": 101,
+    "merged": 98,
+    "repoCount": 5,
+    "top": [
+      {
+        "name": "ngahizie/kantin-fe",
+        "url": "https://github.com/ngahizie/kantin-fe",
+        "owner": "ngahizie",
+        "prs": 89,
+        "merged": 88
+      },
+      {
+        "name": "ngahizie/kantin-be",
+        "url": "https://github.com/ngahizie/kantin-be",
+        "owner": "ngahizie",
+        "prs": 8,
+        "merged": 8
+      },
+      {
+        "name": "google/guava",
+        "url": "https://github.com/google/guava",
+        "owner": "google",
+        "prs": 2,
+        "merged": 0
+      },
+      {
+        "name": "expressjs/multer",
+        "url": "https://github.com/expressjs/multer",
+        "owner": "expressjs",
+        "prs": 1,
+        "merged": 1
+      },
+      {
+        "name": "microsoft/PowerToys",
+        "url": "https://github.com/microsoft/PowerToys",
+        "owner": "microsoft",
+        "prs": 1,
+        "merged": 1
+      }
+    ],
+    "orgs": [
+      "ngahizie",
+      "google",
+      "expressjs",
+      "microsoft"
+    ]
+  },
+  "wakatime": {
+    "hours": 0,
+    "dailyAvg": "0 secs",
+    "since": "since Dec 21 2026",
+    "languages": [],
+    "editors": [],
+    "os": []
+  },
+  "latestRepo": {
+    "name": "Derylfabiensyah",
+    "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
+    "description": null,
+    "pushedAt": "2026-12-21"
+  },
+  "createdAt": "2021-12-23T04:21:57Z",
+  "followers": 12,
+  "following": 19,
+  "allTime": {
+    "contributions": 3011,
+    "commits": 2707,
+    "prs": 101,
+    "issues": 21,
+    "reviews": 140,
+    "restricted": 1724
+  },
+  "recent": {
+    "contributions": 2936,
+    "commits": 2654,
+    "prs": 101,
+    "issues": 15,
+    "reviews": 140,
+    "restricted": 1723,
+    "days": [
+      {
+        "date": "2025-12-21",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2025-12-22",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2025-12-23",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2025-12-24",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2025-12-25",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2025-12-26",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2025-12-27",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2025-12-28",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2025-12-29",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2025-12-30",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2025-12-31",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-01",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-02",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-03",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-04",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-05",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-06",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-07",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-08",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-09",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-10",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-11",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-12",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-13",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-14",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-15",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-16",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-17",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-18",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-19",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-20",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-21",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-22",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-23",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-24",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-01-25",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-01-26",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-01-27",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-01-28",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-01-29",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-01-30",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-01-31",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-01",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-02",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-03",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-04",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-05",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-06",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-07",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-09",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-10",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-11",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-12",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-13",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-14",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-15",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-16",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-17",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-18",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-19",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-20",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-21",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-02-22",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-02-23",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-02-24",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-02-25",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-02-26",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-02-27",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-02-28",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-01",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-02",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-03",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-04",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-05",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-06",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-07",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-08",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-09",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-10",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-11",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-12",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-13",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-14",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-15",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-16",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-17",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-18",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-19",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-20",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-21",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-22",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-23",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-24",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-03-25",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-03-26",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-03-27",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-03-28",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-03-29",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-03-30",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-03-31",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-01",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-02",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-03",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-04",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-05",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-06",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-07",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-08",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-09",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-10",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-11",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-12",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-13",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-14",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-15",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-16",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-17",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-18",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-19",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-20",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-21",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-22",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-23",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-04-24",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-04-25",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-04-26",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-04-27",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-04-28",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-04-29",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-04-30",
+        "contributionCount": 6,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-01",
+        "contributionCount": 4,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-02",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-03",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-04",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-05",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-06",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-07",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-08",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-09",
+        "contributionCount": 1,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-10",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-11",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-12",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-13",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-14",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-15",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-16",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-17",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-18",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-19",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-20",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-21",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-22",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-23",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-24",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-05-25",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-05-26",
+        "contributionCount": 0,
+        "weekday": 2
+      },
+      {
+        "date": "2026-05-27",
+        "contributionCount": 4,
+        "weekday": 3
+      },
+      {
+        "date": "2026-05-28",
+        "contributionCount": 17,
+        "weekday": 4
+      },
+      {
+        "date": "2026-05-29",
+        "contributionCount": 3,
+        "weekday": 5
+      },
+      {
+        "date": "2026-05-30",
+        "contributionCount": 2,
+        "weekday": 6
+      },
+      {
+        "date": "2026-05-31",
+        "contributionCount": 3,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-01",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-02",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-03",
+        "contributionCount": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-04",
+        "contributionCount": 7,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-05",
+        "contributionCount": 42,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-06",
+        "contributionCount": 38,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-07",
+        "contributionCount": 49,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-08",
+        "contributionCount": 47,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-09",
+        "contributionCount": 20,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-10",
+        "contributionCount": 13,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-11",
+        "contributionCount": 6,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-12",
+        "contributionCount": 20,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-13",
+        "contributionCount": 28,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-14",
+        "contributionCount": 15,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-15",
+        "contributionCount": 17,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-16",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-17",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-18",
+        "contributionCount": 34,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-19",
+        "contributionCount": 12,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-20",
+        "contributionCount": 2,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-21",
+        "contributionCount": 36,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-22",
+        "contributionCount": 28,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-23",
+        "contributionCount": 7,
+        "weekday": 2
+      },
+      {
+        "date": "2026-06-24",
+        "contributionCount": 37,
+        "weekday": 3
+      },
+      {
+        "date": "2026-06-25",
+        "contributionCount": 0,
+        "weekday": 4
+      },
+      {
+        "date": "2026-06-26",
+        "contributionCount": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-06-27",
+        "contributionCount": 18,
+        "weekday": 6
+      },
+      {
+        "date": "2026-06-28",
+        "contributionCount": 15,
+        "weekday": 0
+      },
+      {
+        "date": "2026-06-29",
+        "contributionCount": 10,
+        "weekday": 1
+      },
+      {
+        "date": "2026-06-30",
+        "contributionCount": 16,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-01",
+        "contributionCount": 11,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-02",
+        "contributionCount": 10,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-03",
+        "contributionCount": 6,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-04",
+        "contributionCount": 2,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-05",
+        "contributionCount": 3,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-06",
+        "contributionCount": 1,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-07",
+        "contributionCount": 5,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-08",
+        "contributionCount": 3,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-09",
+        "contributionCount": 11,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-10",
+        "contributionCount": 1,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-11",
+        "contributionCount": 6,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-12",
+        "contributionCount": 2,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-13",
+        "contributionCount": 3,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-14",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-15",
+        "contributionCount": 4,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-16",
+        "contributionCount": 30,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-17",
+        "contributionCount": 9,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-18",
+        "contributionCount": 16,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-19",
+        "contributionCount": 31,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-20",
+        "contributionCount": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-21",
+        "contributionCount": 8,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-22",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-23",
+        "contributionCount": 13,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-24",
+        "contributionCount": 9,
+        "weekday": 5
+      },
+      {
+        "date": "2026-07-25",
+        "contributionCount": 9,
+        "weekday": 6
+      },
+      {
+        "date": "2026-07-26",
+        "contributionCount": 5,
+        "weekday": 0
+      },
+      {
+        "date": "2026-07-27",
+        "contributionCount": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-07-28",
+        "contributionCount": 2,
+        "weekday": 2
+      },
+      {
+        "date": "2026-07-29",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-07-30",
+        "contributionCount": 11,
+        "weekday": 4
+      },
+      {
+        "date": "2026-07-31",
+        "contributionCount": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-01",
+        "contributionCount": 4,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-02",
+        "contributionCount": 16,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-03",
+        "contributionCount": 17,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-04",
+        "contributionCount": 5,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-05",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-06",
+        "contributionCount": 10,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-07",
+        "contributionCount": 10,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-08",
+        "contributionCount": 5,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-09",
+        "contributionCount": 1,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-10",
+        "contributionCount": 6,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-11",
+        "contributionCount": 7,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-12",
+        "contributionCount": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-13",
+        "contributionCount": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-14",
+        "contributionCount": 0,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-15",
+        "contributionCount": 1,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-16",
+        "contributionCount": 3,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-17",
+        "contributionCount": 3,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-18",
+        "contributionCount": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-19",
+        "contributionCount": 0,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-20",
+        "contributionCount": 1,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-21",
+        "contributionCount": 37,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-22",
+        "contributionCount": 15,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-23",
+        "contributionCount": 21,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-24",
+        "contributionCount": 0,
+        "weekday": 1
+      },
+      {
+        "date": "2026-08-25",
+        "contributionCount": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-08-26",
+        "contributionCount": 11,
+        "weekday": 3
+      },
+      {
+        "date": "2026-08-27",
+        "contributionCount": 14,
+        "weekday": 4
+      },
+      {
+        "date": "2026-08-28",
+        "contributionCount": 15,
+        "weekday": 5
+      },
+      {
+        "date": "2026-08-29",
+        "contributionCount": 7,
+        "weekday": 6
+      },
+      {
+        "date": "2026-08-30",
+        "contributionCount": 40,
+        "weekday": 0
+      },
+      {
+        "date": "2026-08-31",
+        "contributionCount": 42,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-01",
+        "contributionCount": 24,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-02",
+        "contributionCount": 9,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-03",
+        "contributionCount": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-04",
+        "contributionCount": 12,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-05",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-06",
+        "contributionCount": 20,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-07",
+        "contributionCount": 14,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-08",
+        "contributionCount": 24,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-09",
+        "contributionCount": 14,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-10",
+        "contributionCount": 20,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-11",
+        "contributionCount": 18,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-12",
+        "contributionCount": 21,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-13",
+        "contributionCount": 37,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-14",
+        "contributionCount": 29,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-15",
+        "contributionCount": 21,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-16",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-17",
+        "contributionCount": 18,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-18",
+        "contributionCount": 28,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-19",
+        "contributionCount": 31,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-20",
+        "contributionCount": 45,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-21",
+        "contributionCount": 3,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-22",
+        "contributionCount": 1,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-23",
+        "contributionCount": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-09-24",
+        "contributionCount": 9,
+        "weekday": 4
+      },
+      {
+        "date": "2026-09-25",
+        "contributionCount": 24,
+        "weekday": 5
+      },
+      {
+        "date": "2026-09-26",
+        "contributionCount": 40,
+        "weekday": 6
+      },
+      {
+        "date": "2026-09-27",
+        "contributionCount": 43,
+        "weekday": 0
+      },
+      {
+        "date": "2026-09-28",
+        "contributionCount": 5,
+        "weekday": 1
+      },
+      {
+        "date": "2026-09-29",
+        "contributionCount": 5,
+        "weekday": 2
+      },
+      {
+        "date": "2026-09-30",
+        "contributionCount": 1,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-01",
+        "contributionCount": 31,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-02",
+        "contributionCount": 25,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-03",
+        "contributionCount": 17,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-04",
+        "contributionCount": 32,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-05",
+        "contributionCount": 24,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-06",
+        "contributionCount": 11,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-07",
+        "contributionCount": 35,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-08",
+        "contributionCount": 21,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-09",
+        "contributionCount": 40,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-10",
+        "contributionCount": 20,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-11",
+        "contributionCount": 20,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-12",
+        "contributionCount": 3,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-13",
+        "contributionCount": 15,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-14",
+        "contributionCount": 29,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-15",
+        "contributionCount": 38,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-16",
+        "contributionCount": 52,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-17",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-18",
+        "contributionCount": 60,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-19",
+        "contributionCount": 14,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-20",
+        "contributionCount": 36,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-21",
+        "contributionCount": 12,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-22",
+        "contributionCount": 19,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-23",
+        "contributionCount": 11,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-24",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-10-25",
+        "contributionCount": 0,
+        "weekday": 0
+      },
+      {
+        "date": "2026-10-26",
+        "contributionCount": 27,
+        "weekday": 1
+      },
+      {
+        "date": "2026-10-27",
+        "contributionCount": 7,
+        "weekday": 2
+      },
+      {
+        "date": "2026-10-28",
+        "contributionCount": 3,
+        "weekday": 3
+      },
+      {
+        "date": "2026-10-29",
+        "contributionCount": 29,
+        "weekday": 4
+      },
+      {
+        "date": "2026-10-30",
+        "contributionCount": 20,
+        "weekday": 5
+      },
+      {
+        "date": "2026-10-31",
+        "contributionCount": 20,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-01",
+        "contributionCount": 20,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-02",
+        "contributionCount": 4,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-03",
+        "contributionCount": 15,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-04",
+        "contributionCount": 2,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-05",
+        "contributionCount": 2,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-06",
+        "contributionCount": 7,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-07",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-08",
+        "contributionCount": 10,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-09",
+        "contributionCount": 12,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-10",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-11",
+        "contributionCount": 17,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-12",
+        "contributionCount": 15,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-13",
+        "contributionCount": 10,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-14",
+        "contributionCount": 0,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-15",
+        "contributionCount": 7,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-16",
+        "contributionCount": 9,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-17",
+        "contributionCount": 26,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-18",
+        "contributionCount": 23,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-19",
+        "contributionCount": 17,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-20",
+        "contributionCount": 9,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-21",
+        "contributionCount": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-22",
+        "contributionCount": 17,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-23",
+        "contributionCount": 33,
+        "weekday": 1
+      },
+      {
+        "date": "2026-11-24",
+        "contributionCount": 17,
+        "weekday": 2
+      },
+      {
+        "date": "2026-11-25",
+        "contributionCount": 37,
+        "weekday": 3
+      },
+      {
+        "date": "2026-11-26",
+        "contributionCount": 33,
+        "weekday": 4
+      },
+      {
+        "date": "2026-11-27",
+        "contributionCount": 16,
+        "weekday": 5
+      },
+      {
+        "date": "2026-11-28",
+        "contributionCount": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-11-29",
+        "contributionCount": 10,
+        "weekday": 0
+      },
+      {
+        "date": "2026-11-30",
+        "contributionCount": 31,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-01",
+        "contributionCount": 9,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-02",
+        "contributionCount": 17,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-03",
+        "contributionCount": 10,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-04",
+        "contributionCount": 27,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-05",
+        "contributionCount": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-12-06",
+        "contributionCount": 6,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-07",
+        "contributionCount": 13,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-08",
+        "contributionCount": 6,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-09",
+        "contributionCount": 10,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-10",
+        "contributionCount": 5,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-11",
+        "contributionCount": 4,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-12",
+        "contributionCount": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-12-13",
+        "contributionCount": 7,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-14",
+        "contributionCount": 5,
+        "weekday": 1
+      },
+      {
+        "date": "2026-12-15",
+        "contributionCount": 4,
+        "weekday": 2
+      },
+      {
+        "date": "2026-12-16",
+        "contributionCount": 4,
+        "weekday": 3
+      },
+      {
+        "date": "2026-12-17",
+        "contributionCount": 3,
+        "weekday": 4
+      },
+      {
+        "date": "2026-12-18",
+        "contributionCount": 2,
+        "weekday": 5
+      },
+      {
+        "date": "2026-12-19",
+        "contributionCount": 10,
+        "weekday": 6
+      },
+      {
+        "date": "2026-12-20",
+        "contributionCount": 10,
+        "weekday": 0
+      },
+      {
+        "date": "2026-12-21",
+        "contributionCount": 17,
+        "weekday": 1
+      }
+    ],
+    "languageWeights": [
+      {
+        "weight": 322,
+        "edges": [
+          {
+            "size": 3184047,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 8551,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2306,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 2263,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 300,
+        "edges": [
+          {
+            "size": 794636,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 515874,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 285653,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 227627,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 25367,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 24328,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 19760,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 14347,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 70,
+        "edges": [
+          {
+            "size": 365005,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2913,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 465,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 44,
+        "edges": [
+          {
+            "size": 2779117,
+            "node": {
+              "name": "Java"
+            }
+          },
+          {
+            "size": 205758,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 33333,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 13704,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 6910,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 3102,
+            "node": {
+              "name": "Dockerfile"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 31,
+        "edges": [
+          {
+            "size": 185371,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 138610,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 999,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 511,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 23,
+        "edges": [
+          {
+            "size": 323623,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 26436,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19940,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 2764,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1425,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 1218,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 132,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 21,
+        "edges": [
+          {
+            "size": 15483,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 18,
+        "edges": [
+          {
+            "size": 125315,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 25394,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19769,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 16876,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2147,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1567,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1488,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 118,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 15,
+        "edges": [
+          {
+            "size": 59706,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 12,
+        "edges": [
+          {
+            "size": 76486,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 24799,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19720,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 9204,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2172,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1523,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1488,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 123,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 12,
+        "edges": [
+          {
+            "size": 18424,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 10611,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 8022,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 10,
+        "edges": [
+          {
+            "size": 233373,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 135270,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 24128,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19474,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 1837,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1425,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 123,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 9,
+        "edges": [
+          {
+            "size": 50089,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 6797,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1022,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 14786,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 11329,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 826,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 107086,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 84123,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 2571,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1835,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 6,
+        "edges": [
+          {
+            "size": 261590,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 24959,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19749,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 2281,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1527,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1488,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 125,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 4,
+        "edges": [
+          {
+            "size": 15055,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 10369,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2676,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 18426,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 16544,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 9104,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 82568,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 63579,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 32438,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 27810,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 24207,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 82568,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 62119,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 458,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 390,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 20157,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 770,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 18291,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 11342,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 6656,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 3269,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2084,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1280,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 30539859,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 26932168,
+            "node": {
+              "name": "C#"
+            }
+          },
+          {
+            "size": 11230781,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 1570145,
+            "node": {
+              "name": "PowerShell"
+            }
+          },
+          {
+            "size": 158074,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 23935,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 9845,
+            "node": {
+              "name": "HLSL"
+            }
+          },
+          {
+            "size": 9666,
+            "node": {
+              "name": "Rich Text Format"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 188181,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 137852,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 73717,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 21042,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1123,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 15853,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2610,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 369,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5691,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2257,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 402,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "repos": {
+    "total": 38,
+    "public": 38,
+    "private": 0,
+    "stars": 29,
+    "forks": 0,
+    "publicLanguages": [
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18424,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 10611,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 8022,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 59706,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 233373,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 135270,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 24128,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19474,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 1837,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1425,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 123,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 82568,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 63579,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 32438,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 27810,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 24207,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 50089,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 6797,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1022,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 14786,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 11329,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 826,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 125315,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 25394,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19769,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 16876,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2147,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1567,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 1488,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 118,
+            "node": {
+              "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18291,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 11342,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 6656,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18426,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 16544,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 9104,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 15853,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2610,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 369,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 82568,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 62119,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 458,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 390,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 250333,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 187924,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 121980,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 86116,
+            "node": {
+              "name": "SCSS"
+            }
+          },
+          {
+            "size": 59334,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 5691,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2257,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 402,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 221418,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 187295,
+            "node": {
+              "name": "Vue"
+            }
+          },
+          {
+            "size": 996,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 89,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 723978,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 141950,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 101715,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 353,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 18163,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 1888,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 723987,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 138898,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 73996,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 1359,
+            "node": {
+              "name": "Hack"
+            }
+          },
+          {
+            "size": 353,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 82595,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 52482,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 390,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 353,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 40331,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 23774,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 19428,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 1728,
+            "node": {
+              "name": "Swift"
+            }
+          },
+          {
+            "size": 1425,
+            "node": {
+              "name": "C"
+            }
+          },
+          {
+            "size": 1226,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 124,
+            "node": {
+              "name": "Kotlin"
+            }
+          },
+          {
+            "size": 38,
+            "node": {
+              "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 211157,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 48004,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 9698,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 2845,
+            "node": {
+              "name": "Hack"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 1097,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1025,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 696,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 23997,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 20212,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 8561,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 109074,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 79843,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 58556,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 160117,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 17530,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 513,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 2095,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 57521,
+            "node": {
+              "name": "Python"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 185371,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 138610,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 999,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 511,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 365005,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 2913,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 465,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 107086,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 84123,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 2571,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 1835,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 15483,
+            "node": {
+              "name": "Go"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 20157,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 770,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 794636,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 515874,
+            "node": {
+              "name": "Python"
+            }
+          },
+          {
+            "size": 285653,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 227627,
+            "node": {
+              "name": "Dart"
+            }
+          },
+          {
+            "size": 25367,
+            "node": {
+              "name": "C++"
+            }
+          },
+          {
+            "size": 24328,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 19760,
+            "node": {
+              "name": "CMake"
+            }
+          },
+          {
+            "size": 14347,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 15055,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 10369,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 2676,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 137852,
+            "node": {
+              "name": "Blade"
+            }
+          },
+          {
+            "size": 73717,
+            "node": {
+              "name": "PHP"
+            }
+          },
+          {
+            "size": 21042,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 1123,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      }
+    ]
+  },
+  "recentRepos": [],
+  "projects": {
+    "Derylfabiensyah/passify": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-10-01T06:35:08Z"
+    },
+    "Derylfabiensyah/Craftify": {
+      "stars": 0,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-08-04T14:40:17Z"
+    },
+    "Derylfabiensyah/Habitree": {
+      "stars": 0,
+      "forks": 0,
+      "language": "PHP",
+      "pushedAt": "2026-12-09T02:41:45Z"
+    },
+    "Derylfabiensyah/fokus-keluarga": {
+      "stars": 0,
+      "forks": 0,
+      "language": "TypeScript",
+      "pushedAt": "2026-12-06T06:45:01Z"
+    },
+    "Derylfabiensyah/calture-motors": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Blade",
+      "pushedAt": "2026-05-31T08:43:20Z"
+    },
+    "Derylfabiensyah/muslim-app": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Dart",
+      "pushedAt": "2026-06-07T06:52:00Z"
+    },
+    "Derylfabiensyah/SIPOIN": {
+      "stars": 1,
+      "forks": 0,
+      "language": "Dart",
+      "pushedAt": "2026-06-09T10:57:39Z"
+    },
+    "Derylfabiensyah/TCG-cards": {
+      "stars": 1,
+      "forks": 0,
+      "language": "JavaScript",
+      "pushedAt": "2026-07-10T12:21:39Z"
+    },
+    "Derylfabiensyah/quiz-app": {
+      "stars": 1,
+      "forks": 0,
+      "language": "CSS",
+      "pushedAt": "2026-05-28T05:12:40Z"
+    }
+  },
+  "posts": []
+}

@@ -1,0 +1,114 @@
+{
+  "name": "Deryl Fabiensyah",
+  "handle": "Derylfabiensyah",
+  "headline": "Frontend Developer",
+  "tagline": "Crafting responsive web & mobile apps with TypeScript, React, and Flutter.",
+  "location": "Indonesia",
+  "summary": "Frontend Developer building responsive, interactive web and mobile interfaces with TypeScript, React, Laravel, and Flutter.",
+  "availability": "Open to collaboration",
+  "current": {
+    "role": "Frontend Developer",
+    "company": "Web & Mobile Builder",
+    "since": "2024-01"
+  },
+  "experience": [
+    {
+      "role": "Frontend Developer",
+      "company": "Web & Mobile Builder",
+      "start": "2024-01",
+      "end": null,
+      "highlights": [
+        "Building interactive React, TypeScript, and Flutter applications"
+      ]
+    }
+  ],
+  "education": [],
+  "certifications": [],
+  "projects": [
+    {
+      "name": "passify",
+      "description": "Password & credential manager web application built with JavaScript.",
+      "repo": "Derylfabiensyah/passify",
+      "url": "https://github.com/Derylfabiensyah/passify",
+      "live": false
+    },
+    {
+      "name": "Craftify",
+      "description": "Interactive creative web application built with JavaScript.",
+      "repo": "Derylfabiensyah/Craftify",
+      "url": "https://craftify-5f8m.vercel.app",
+      "live": true
+    },
+    {
+      "name": "Habitree",
+      "description": "Habit tracking web application built with PHP & modern frontend.",
+      "repo": "Derylfabiensyah/Habitree",
+      "url": "https://habitree-beta.vercel.app",
+      "live": true
+    },
+    {
+      "name": "fokus-keluarga",
+      "description": "Family-focused web platform built with TypeScript.",
+      "repo": "Derylfabiensyah/fokus-keluarga",
+      "url": "https://fokus-keluarga.vercel.app",
+      "live": true
+    },
+    {
+      "name": "calture-motors",
+      "description": "Website marketplace mobil bekas untuk mencari mobil, melihat detail kendaraan, dan booking online.",
+      "repo": "Derylfabiensyah/calture-motors",
+      "url": "https://github.com/Derylfabiensyah/calture-motors",
+      "live": false
+    },
+    {
+      "name": "muslim-app",
+      "description": "Daily Muslim companion mobile application built with Dart & Flutter.",
+      "repo": "Derylfabiensyah/muslim-app",
+      "url": "https://github.com/Derylfabiensyah/muslim-app",
+      "live": false
+    },
+    {
+      "name": "SIPOIN",
+      "description": "Aplikasi manajemen poin siswa untuk mencatat pelanggaran dan prestasi siswa secara digital.",
+      "repo": "Derylfabiensyah/SIPOIN",
+      "url": "https://sipoin-ecru.vercel.app",
+      "live": true
+    },
+    {
+      "name": "TCG-cards",
+      "description": "Brewek: aplikasi pack opening simulator untuk membuka booster pack TCG dan koleksi kartu digital.",
+      "repo": "Derylfabiensyah/TCG-cards",
+      "url": "https://brewek-in.vercel.app/",
+      "live": true
+    },
+    {
+      "name": "quiz-app",
+      "description": "Aplikasi quiz interaktif berbasis React dengan soal pilihan ganda.",
+      "repo": "Derylfabiensyah/quiz-app",
+      "url": "https://quiz-app-8xdi.vercel.app/",
+      "live": true
+    }
+  ],
+  "skillicons": {
+    "dev": "ts,js,react,html,css,tailwind,php,laravel,dart,flutter,go,py,nodejs",
+    "tools": "git,github,vercel,vscode,androidstudio,figma,mysql"
+  },
+  "socials": [
+    {
+      "label": "Instagram",
+      "url": "https://www.instagram.com/deryl_fabiensyah",
+      "icon": "instagram",
+      "handle": "@deryl_fabiensyah"
+    }
+  ],
+  "email": "derylfabien09@gmail.com",
+  "website": "https://derylfabiensyah.com",
+  "blog_posts": [],
+  "projects_auto": {
+    "enabled": false
+  },
+  "wakatime": {
+    "user": "ca324552-f038-41b2-8f0a-37eb3245c84e",
+    "url": "https://wakatime.com/@ca324552-f038-41b2-8f0a-37eb3245c84e"
+  }
+}

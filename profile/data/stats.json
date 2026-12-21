@@ -23,7 +23,7 @@
     },
     {
       "year": 2026,
-      "count": 2936
+      "count": 2941
     }
   ],
   "oss": {
@@ -92,16 +92,16 @@
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3011,
-    "commits": 2707,
+    "contributions": 3016,
+    "commits": 2712,
     "prs": 101,
     "issues": 21,
     "reviews": 140,
     "restricted": 1724
   },
   "recent": {
-    "contributions": 2936,
-    "commits": 2654,
+    "contributions": 2941,
+    "commits": 2659,
     "prs": 101,
     "issues": 15,
     "reviews": 140,
@@ -1934,7 +1934,7 @@
       },
       {
         "date": "2026-12-21",
-        "contributionCount": 17,
+        "contributionCount": 22,
         "weekday": 1
       }
     ],
@@ -2048,7 +2048,7 @@
         "weight": 44,
         "edges": [
           {
-            "size": 2779117,
+            "size": 2793965,
             "node": {
               "name": "Java"
             }
@@ -2179,6 +2179,17 @@
         ]
       },
       {
+        "weight": 20,
+        "edges": [
+          {
+            "size": 107109,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
         "weight": 18,
         "edges": [
           {
@@ -2227,17 +2238,6 @@
             "size": 118,
             "node": {
               "name": "Kotlin"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 15,
-        "edges": [
-          {
-            "size": 59706,
-            "node": {
-              "name": "JavaScript"
             }
           }
         ]
@@ -2653,21 +2653,21 @@
         "weight": 2,
         "edges": [
           {
-            "size": 3269,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 2084,
+            "size": 21056,
             "node": {
               "name": "CSS"
             }
           },
           {
-            "size": 1280,
+            "size": 10827,
             "node": {
               "name": "HTML"
+            }
+          },
+          {
+            "size": 6178,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2847,7 +2847,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 59706,
+            "size": 107109,
             "node": {
               "name": "JavaScript"
             }

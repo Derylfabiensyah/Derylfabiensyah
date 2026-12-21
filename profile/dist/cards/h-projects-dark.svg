@@ -29,10 +29,11 @@
 @keyframes pulse{0%{opacity:.6;transform:scale(1)}70%,100%{opacity:0;transform:scale(2.6)}}
 @keyframes shine{from{transform:translateX(0)}to{transform:translateX(var(--to))}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<defs><clipPath id="card"><path d="M42 0H842C880.22 0 884 3.78 884 42V42C884 80.22 880.22 84 842 84H42C3.78 84 0 80.22 0 42V42C0 3.78 3.78 0 42 0Z"/></clipPath></defs>
+<defs><clipPath id="card"><path d="M25 0H859C881.75 0 884 2.25 884 25V59C884 81.75 881.75 84 859 84H25C2.25 84 0 81.75 0 59V25C0 2.25 2.25 0 25 0Z"/></clipPath></defs>
 <g transform="translate(8 8)">
-<path d="M42 0H842C880.22 0 884 3.78 884 42V42C884 80.22 880.22 84 842 84H42C3.78 84 0 80.22 0 42V42C0 3.78 3.78 0 42 0Z" fill="#161616" stroke="#2A2A2A" stroke-width="1"/>
+<path d="M25 0H859C881.75 0 884 2.25 884 25V59C884 81.75 881.75 84 859 84H25C2.25 84 0 81.75 0 59V25C0 2.25 2.25 0 25 0Z" transform="translate(5 5)" fill="#000000"/>
+<path d="M25 0H859C881.75 0 884 2.25 884 25V59C884 81.75 881.75 84 859 84H25C2.25 84 0 81.75 0 59V25C0 2.25 2.25 0 25 0Z" fill="#141414" stroke="#E5E0D5" stroke-width="3"/>
 <g clip-path="url(#card)"></g>
-<g class="rise" style="animation-delay:0.00s"><text x="62" y="52" font-family="PDisplay" font-size="30" letter-spacing="-1.05" fill="#F4F1EA">Featured projects</text></g><g class="fade" style="animation-delay:0.06s"><text x="852" y="50" font-family="PMono" font-size="11.5" letter-spacing="0.92" fill="#77746E" text-anchor="end">9 picks · click a card to open it</text></g><g class="spin" style="animation-delay:0.12s"><path d="M42 31C44.42 39.58 44.42 39.58 53 42C44.42 44.42 44.42 44.42 42 53C39.58 44.42 39.58 44.42 31 42C39.58 39.58 39.58 39.58 42 31Z" fill="#CDF564"/></g>
+<g class="rise" style="animation-delay:0.00s"><text x="62" y="52" font-family="PDisplay" font-size="30" letter-spacing="-1.05" fill="#FFFDF7">Featured projects</text></g><g class="fade" style="animation-delay:0.06s"><text x="852" y="50" font-family="PMono" font-size="11.5" letter-spacing="0.92" fill="#A1A1AA" text-anchor="end">9 picks · click a card to open it</text></g><g class="spin" style="animation-delay:0.12s"><path d="M42 31C44.42 39.58 44.42 39.58 53 42C44.42 44.42 44.42 44.42 42 53C39.58 44.42 39.58 44.42 31 42C39.58 39.58 39.58 39.58 42 31Z" fill="#FFE500"/></g>
 </g>
 </svg>

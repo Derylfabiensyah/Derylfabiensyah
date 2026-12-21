@@ -2,7 +2,7 @@
 
 <div align="center"><!-- tiles: hero --></div>
 
-<p align="center"><a href="https://github.com/{{handle}}"><img src="https://komarev.com/ghpvc/?username={{handle}}&label=PROFILE%20VIEWS&color=CDF564&labelColor=121212&style=flat-square" alt="Profile views"></a></p>
+<p align="center"><a href="https://github.com/{{handle}}"><img src="https://komarev.com/ghpvc/?username={{handle}}&label=PROFILE%20VIEWS&color=FFE500&labelColor=000000&style=flat-square" alt="Profile views"></a></p>
 
 <div align="center"><!-- tiles: stats --><!-- tiles: languages --><!-- tiles: time --><!-- tiles: oss --><!-- tiles: h-projects --><!-- tiles: projects --><!-- tiles: stack --></div>
 

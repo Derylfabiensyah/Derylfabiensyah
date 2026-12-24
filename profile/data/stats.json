@@ -23,20 +23,20 @@
     },
     {
       "year": 2026,
-      "count": 2961
+      "count": 2984
     }
   ],
   "oss": {
-    "opened": 103,
-    "merged": 101,
-    "repoCount": 5,
+    "opened": 105,
+    "merged": 102,
+    "repoCount": 6,
     "top": [
       {
         "name": "ngahizie/kantin-fe",
         "url": "https://github.com/ngahizie/kantin-fe",
         "owner": "ngahizie",
-        "prs": 91,
-        "merged": 91
+        "prs": 92,
+        "merged": 92
       },
       {
         "name": "ngahizie/kantin-be",
@@ -65,6 +65,13 @@
         "owner": "microsoft",
         "prs": 1,
         "merged": 1
+      },
+      {
+        "name": "ngahizie/bootcamp-FE",
+        "url": "https://github.com/ngahizie/bootcamp-FE",
+        "owner": "ngahizie",
+        "prs": 1,
+        "merged": 0
       }
     ],
     "orgs": [
@@ -76,23 +83,23 @@
   },
   "wakatime": {
     "hours": 4,
-    "dailyAvg": "14 mins",
+    "dailyAvg": "15 mins",
     "since": "since Aug 10 2026",
     "languages": [
       {
         "name": "Other",
-        "pct": 80,
+        "pct": 77,
         "hours": 15
       },
       {
         "name": "JavaScript",
-        "pct": 11,
+        "pct": 12,
         "hours": 2
       },
       {
         "name": "HTML",
-        "pct": 2,
-        "hours": 0
+        "pct": 3,
+        "hours": 1
       },
       {
         "name": "JSON",
@@ -104,7 +111,7 @@
       {
         "name": "VS Code",
         "pct": 100,
-        "hours": 19
+        "hours": 20
       },
       {
         "name": "Antigravity",
@@ -116,7 +123,7 @@
       {
         "name": "Windows",
         "pct": 100,
-        "hours": 19
+        "hours": 20
       }
     ]
   },
@@ -124,32 +131,27 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-22"
+    "pushedAt": "2026-12-23"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3036,
-    "commits": 5399,
-    "prs": 206,
-    "issues": 36,
+    "contributions": 3059,
+    "commits": 5405,
+    "prs": 208,
+    "issues": 51,
     "reviews": 288,
     "restricted": 3447
   },
   "recent": {
-    "contributions": 2961,
-    "commits": 2673,
-    "prs": 103,
-    "issues": 15,
+    "contributions": 2984,
+    "commits": 2679,
+    "prs": 105,
+    "issues": 30,
     "reviews": 144,
     "restricted": 1723,
     "days": [
-      {
-        "date": "2025-12-23",
-        "contributionCount": 0,
-        "weekday": 2
-      },
       {
         "date": "2025-12-24",
         "contributionCount": 0,
@@ -1972,16 +1974,21 @@
       },
       {
         "date": "2026-12-23",
-        "contributionCount": 0,
+        "contributionCount": 19,
         "weekday": 3
+      },
+      {
+        "date": "2026-12-24",
+        "contributionCount": 4,
+        "weekday": 4
       }
     ],
     "languageWeights": [
       {
-        "weight": 327,
+        "weight": 329,
         "edges": [
           {
-            "size": 3199815,
+            "size": 3204226,
             "node": {
               "name": "TypeScript"
             }
@@ -2086,7 +2093,7 @@
         "weight": 44,
         "edges": [
           {
-            "size": 2830152,
+            "size": 2836259,
             "node": {
               "name": "Java"
             }
@@ -2277,6 +2284,29 @@
         "weight": 12,
         "edges": [
           {
+            "size": 18424,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 10611,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 8022,
+            "node": {
+              "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 12,
+        "edges": [
+          {
             "size": 76486,
             "node": {
               "name": "Dart"
@@ -2322,29 +2352,6 @@
             "size": 123,
             "node": {
               "name": "Kotlin"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 12,
-        "edges": [
-          {
-            "size": 18424,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 10611,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 8022,
-            "node": {
-              "name": "CSS"
             }
           }
         ]
@@ -2481,29 +2488,6 @@
         "weight": 6,
         "edges": [
           {
-            "size": 20532,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 13377,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 9884,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 6,
-        "edges": [
-          {
             "size": 261590,
             "node": {
               "name": "Dart"
@@ -2549,6 +2533,29 @@
             "size": 38,
             "node": {
               "name": "Objective-C"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 6,
+        "edges": [
+          {
+            "size": 20532,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 13377,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 9884,
+            "node": {
+              "name": "HTML"
             }
           }
         ]
@@ -2600,6 +2607,35 @@
         ]
       },
       {
+        "weight": 3,
+        "edges": [
+          {
+            "size": 4293,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 4162,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 957,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 376,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
         "weight": 2,
         "edges": [
           {
@@ -2612,6 +2648,29 @@
             "size": 770,
             "node": {
               "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 2,
+        "edges": [
+          {
+            "size": 18291,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 11342,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 6656,
+            "node": {
+              "name": "JavaScript"
             }
           }
         ]
@@ -2655,29 +2714,6 @@
         "weight": 2,
         "edges": [
           {
-            "size": 18291,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 11342,
-            "node": {
-              "name": "HTML"
-            }
-          },
-          {
-            "size": 6656,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 2,
-        "edges": [
-          {
             "size": 82568,
             "node": {
               "name": "Blade"
@@ -2713,7 +2749,7 @@
             }
           },
           {
-            "size": 26987347,
+            "size": 26988721,
             "node": {
               "name": "C#"
             }
@@ -2763,6 +2799,29 @@
             "size": 188181,
             "node": {
               "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
+            "size": 100231,
+            "node": {
+              "name": "Go"
+            }
+          },
+          {
+            "size": 750,
+            "node": {
+              "name": "Makefile"
+            }
+          },
+          {
+            "size": 347,
+            "node": {
+              "name": "Dockerfile"
             }
           }
         ]

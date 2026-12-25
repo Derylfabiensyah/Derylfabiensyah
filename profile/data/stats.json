@@ -23,12 +23,12 @@
     },
     {
       "year": 2026,
-      "count": 2984
+      "count": 3002
     }
   ],
   "oss": {
-    "opened": 105,
-    "merged": 102,
+    "opened": 108,
+    "merged": 104,
     "repoCount": 6,
     "top": [
       {
@@ -44,6 +44,13 @@
         "owner": "ngahizie",
         "prs": 8,
         "merged": 8
+      },
+      {
+        "name": "ngahizie/bootcamp-FE",
+        "url": "https://github.com/ngahizie/bootcamp-FE",
+        "owner": "ngahizie",
+        "prs": 4,
+        "merged": 2
       },
       {
         "name": "google/guava",
@@ -65,13 +72,6 @@
         "owner": "microsoft",
         "prs": 1,
         "merged": 1
-      },
-      {
-        "name": "ngahizie/bootcamp-FE",
-        "url": "https://github.com/ngahizie/bootcamp-FE",
-        "owner": "ngahizie",
-        "prs": 1,
-        "merged": 0
       }
     ],
     "orgs": [
@@ -82,19 +82,19 @@
     ]
   },
   "wakatime": {
-    "hours": 4,
-    "dailyAvg": "15 mins",
+    "hours": 5,
+    "dailyAvg": "17 mins",
     "since": "since Aug 10 2026",
     "languages": [
       {
         "name": "Other",
-        "pct": 77,
+        "pct": 74,
         "hours": 15
       },
       {
         "name": "JavaScript",
-        "pct": 12,
-        "hours": 2
+        "pct": 15,
+        "hours": 3
       },
       {
         "name": "HTML",
@@ -103,19 +103,19 @@
       },
       {
         "name": "JSON",
-        "pct": 2,
+        "pct": 1,
         "hours": 0
       }
     ],
     "editors": [
       {
         "name": "VS Code",
-        "pct": 100,
-        "hours": 20
+        "pct": 99,
+        "hours": 21
       },
       {
         "name": "Antigravity",
-        "pct": 0,
+        "pct": 1,
         "hours": 0
       }
     ],
@@ -123,7 +123,7 @@
       {
         "name": "Windows",
         "pct": 100,
-        "hours": 20
+        "hours": 21
       }
     ]
   },
@@ -131,32 +131,27 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-23"
+    "pushedAt": "2026-12-24"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3059,
-    "commits": 5405,
-    "prs": 208,
+    "contributions": 3077,
+    "commits": 5415,
+    "prs": 211,
     "issues": 51,
-    "reviews": 288,
+    "reviews": 293,
     "restricted": 3447
   },
   "recent": {
-    "contributions": 2984,
-    "commits": 2679,
-    "prs": 105,
+    "contributions": 3002,
+    "commits": 2689,
+    "prs": 108,
     "issues": 30,
-    "reviews": 144,
+    "reviews": 149,
     "restricted": 1723,
     "days": [
-      {
-        "date": "2025-12-24",
-        "contributionCount": 0,
-        "weekday": 3
-      },
       {
         "date": "2025-12-25",
         "contributionCount": 0,
@@ -1979,8 +1974,13 @@
       },
       {
         "date": "2026-12-24",
-        "contributionCount": 4,
+        "contributionCount": 22,
         "weekday": 4
+      },
+      {
+        "date": "2026-12-25",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
@@ -2281,24 +2281,30 @@
         ]
       },
       {
-        "weight": 12,
+        "weight": 13,
         "edges": [
           {
-            "size": 18424,
+            "size": 317563,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 21301,
             "node": {
               "name": "JavaScript"
             }
           },
           {
-            "size": 10611,
+            "size": 4448,
             "node": {
-              "name": "HTML"
+              "name": "CSS"
             }
           },
           {
-            "size": 8022,
+            "size": 376,
             "node": {
-              "name": "CSS"
+              "name": "HTML"
             }
           }
         ]
@@ -2352,6 +2358,29 @@
             "size": 123,
             "node": {
               "name": "Kotlin"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 12,
+        "edges": [
+          {
+            "size": 18424,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 10611,
+            "node": {
+              "name": "HTML"
+            }
+          },
+          {
+            "size": 8022,
+            "node": {
+              "name": "CSS"
             }
           }
         ]
@@ -2436,29 +2465,6 @@
         "weight": 8,
         "edges": [
           {
-            "size": 14786,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 11329,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 826,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 8,
-        "edges": [
-          {
             "size": 107086,
             "node": {
               "name": "PHP"
@@ -2480,6 +2486,29 @@
             "size": 1835,
             "node": {
               "name": "CSS"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 8,
+        "edges": [
+          {
+            "size": 14786,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 11329,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 826,
+            "node": {
+              "name": "HTML"
             }
           }
         ]
@@ -2607,35 +2636,6 @@
         ]
       },
       {
-        "weight": 3,
-        "edges": [
-          {
-            "size": 4293,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 4162,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 957,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 376,
-            "node": {
-              "name": "HTML"
-            }
-          }
-        ]
-      },
-      {
         "weight": 2,
         "edges": [
           {
@@ -2743,13 +2743,24 @@
         "weight": 1,
         "edges": [
           {
+            "size": 188181,
+            "node": {
+              "name": "JavaScript"
+            }
+          }
+        ]
+      },
+      {
+        "weight": 1,
+        "edges": [
+          {
             "size": 30539859,
             "node": {
               "name": "C"
             }
           },
           {
-            "size": 26988721,
+            "size": 27017540,
             "node": {
               "name": "C#"
             }
@@ -2796,18 +2807,7 @@
         "weight": 1,
         "edges": [
           {
-            "size": 188181,
-            "node": {
-              "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 1,
-        "edges": [
-          {
-            "size": 100231,
+            "size": 259977,
             "node": {
               "name": "Go"
             }

@@ -23,12 +23,12 @@
     },
     {
       "year": 2026,
-      "count": 3002
+      "count": 3016
     }
   ],
   "oss": {
-    "opened": 108,
-    "merged": 104,
+    "opened": 110,
+    "merged": 108,
     "repoCount": 6,
     "top": [
       {
@@ -49,8 +49,8 @@
         "name": "ngahizie/bootcamp-FE",
         "url": "https://github.com/ngahizie/bootcamp-FE",
         "owner": "ngahizie",
-        "prs": 4,
-        "merged": 2
+        "prs": 6,
+        "merged": 6
       },
       {
         "name": "google/guava",
@@ -82,23 +82,23 @@
     ]
   },
   "wakatime": {
-    "hours": 5,
-    "dailyAvg": "17 mins",
+    "hours": 6,
+    "dailyAvg": "20 mins",
     "since": "since Aug 10 2026",
     "languages": [
       {
         "name": "Other",
-        "pct": 74,
-        "hours": 15
+        "pct": 72,
+        "hours": 16
       },
       {
         "name": "JavaScript",
-        "pct": 15,
-        "hours": 3
+        "pct": 18,
+        "hours": 4
       },
       {
         "name": "HTML",
-        "pct": 3,
+        "pct": 4,
         "hours": 1
       },
       {
@@ -111,7 +111,7 @@
       {
         "name": "VS Code",
         "pct": 99,
-        "hours": 21
+        "hours": 23
       },
       {
         "name": "Antigravity",
@@ -123,7 +123,7 @@
       {
         "name": "Windows",
         "pct": 100,
-        "hours": 21
+        "hours": 23
       }
     ]
   },
@@ -131,32 +131,27 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-24"
+    "pushedAt": "2026-12-25"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3077,
-    "commits": 5415,
-    "prs": 211,
+    "contributions": 3091,
+    "commits": 5427,
+    "prs": 213,
     "issues": 51,
     "reviews": 293,
-    "restricted": 3447
+    "restricted": 3453
   },
   "recent": {
-    "contributions": 3002,
-    "commits": 2689,
-    "prs": 108,
+    "contributions": 3016,
+    "commits": 2701,
+    "prs": 110,
     "issues": 30,
     "reviews": 149,
-    "restricted": 1723,
+    "restricted": 1729,
     "days": [
-      {
-        "date": "2025-12-25",
-        "contributionCount": 0,
-        "weekday": 4
-      },
       {
         "date": "2025-12-26",
         "contributionCount": 0,
@@ -1974,13 +1969,18 @@
       },
       {
         "date": "2026-12-24",
-        "contributionCount": 22,
+        "contributionCount": 24,
         "weekday": 4
       },
       {
         "date": "2026-12-25",
-        "contributionCount": 0,
+        "contributionCount": 12,
         "weekday": 5
+      },
+      {
+        "date": "2026-12-26",
+        "contributionCount": 0,
+        "weekday": 6
       }
     ],
     "languageWeights": [
@@ -2228,6 +2228,35 @@
         ]
       },
       {
+        "weight": 19,
+        "edges": [
+          {
+            "size": 382929,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 21301,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 4448,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 376,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
         "weight": 18,
         "edges": [
           {
@@ -2276,35 +2305,6 @@
             "size": 118,
             "node": {
               "name": "Kotlin"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 13,
-        "edges": [
-          {
-            "size": 317563,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 21301,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 4448,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 376,
-            "node": {
-              "name": "HTML"
             }
           }
         ]
@@ -2760,7 +2760,7 @@
             }
           },
           {
-            "size": 27017540,
+            "size": 27022073,
             "node": {
               "name": "C#"
             }

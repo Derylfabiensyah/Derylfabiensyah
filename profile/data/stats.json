@@ -23,12 +23,12 @@
     },
     {
       "year": 2026,
-      "count": 3018
+      "count": 3045
     }
   ],
   "oss": {
-    "opened": 110,
-    "merged": 108,
+    "opened": 114,
+    "merged": 112,
     "repoCount": 6,
     "top": [
       {
@@ -39,18 +39,18 @@
         "merged": 92
       },
       {
+        "name": "ngahizie/bootcamp-FE",
+        "url": "https://github.com/ngahizie/bootcamp-FE",
+        "owner": "ngahizie",
+        "prs": 10,
+        "merged": 10
+      },
+      {
         "name": "ngahizie/kantin-be",
         "url": "https://github.com/ngahizie/kantin-be",
         "owner": "ngahizie",
         "prs": 8,
         "merged": 8
-      },
-      {
-        "name": "ngahizie/bootcamp-FE",
-        "url": "https://github.com/ngahizie/bootcamp-FE",
-        "owner": "ngahizie",
-        "prs": 6,
-        "merged": 6
       },
       {
         "name": "google/guava",
@@ -131,26 +131,26 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-26"
+    "pushedAt": "2026-12-27"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3093,
-    "commits": 5428,
-    "prs": 213,
+    "contributions": 3120,
+    "commits": 5445,
+    "prs": 217,
     "issues": 51,
-    "reviews": 294,
-    "restricted": 3453
+    "reviews": 300,
+    "restricted": 3463
   },
   "recent": {
-    "contributions": 3018,
-    "commits": 2702,
-    "prs": 110,
+    "contributions": 3045,
+    "commits": 2719,
+    "prs": 114,
     "issues": 30,
-    "reviews": 150,
-    "restricted": 1729,
+    "reviews": 156,
+    "restricted": 1739,
     "days": [
       {
         "date": "2025-12-28",
@@ -1974,8 +1974,13 @@
       },
       {
         "date": "2026-12-27",
-        "contributionCount": 0,
+        "contributionCount": 25,
         "weekday": 0
+      },
+      {
+        "date": "2026-12-28",
+        "contributionCount": 2,
+        "weekday": 1
       }
     ],
     "languageWeights": [
@@ -2155,6 +2160,35 @@
         ]
       },
       {
+        "weight": 27,
+        "edges": [
+          {
+            "size": 820038,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 21301,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 6508,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 899,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
         "weight": 25,
         "edges": []
       },
@@ -2218,35 +2252,6 @@
             "size": 15483,
             "node": {
               "name": "Go"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 20,
-        "edges": [
-          {
-            "size": 490034,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 21301,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 4535,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 397,
-            "node": {
-              "name": "HTML"
             }
           }
         ]
@@ -2802,13 +2807,25 @@
         "weight": 1,
         "edges": [
           {
-            "size": 334101,
+            "size": 786257,
             "node": {
               "name": "Go"
             }
           },
           {
-            "size": 750,
+            "size": 13171,
+            "node": {
+              "name": "Shell"
+            }
+          },
+          {
+            "size": 10170,
+            "node": {
+              "name": "PLpgSQL"
+            }
+          },
+          {
+            "size": 948,
             "node": {
               "name": "Makefile"
             }

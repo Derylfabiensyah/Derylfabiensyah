@@ -23,12 +23,12 @@
     },
     {
       "year": 2026,
-      "count": 3059
+      "count": 3066
     }
   ],
   "oss": {
     "opened": 123,
-    "merged": 120,
+    "merged": 121,
     "repoCount": 7,
     "top": [
       {
@@ -43,7 +43,7 @@
         "url": "https://github.com/ngahizie/bootcamp-FE",
         "owner": "ngahizie",
         "prs": 13,
-        "merged": 12
+        "merged": 13
       },
       {
         "name": "ngahizie/kantin-be",
@@ -139,32 +139,27 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-28"
+    "pushedAt": "2026-12-29"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3134,
-    "commits": 5438,
+    "contributions": 3141,
+    "commits": 5439,
     "prs": 229,
-    "issues": 59,
+    "issues": 65,
     "reviews": 301,
     "restricted": 3443
   },
   "recent": {
-    "contributions": 3059,
-    "commits": 2715,
+    "contributions": 3066,
+    "commits": 2716,
     "prs": 123,
-    "issues": 38,
+    "issues": 44,
     "reviews": 157,
     "restricted": 1726,
     "days": [
-      {
-        "date": "2025-12-29",
-        "contributionCount": 0,
-        "weekday": 1
-      },
       {
         "date": "2025-12-30",
         "contributionCount": 0,
@@ -1987,8 +1982,13 @@
       },
       {
         "date": "2026-12-29",
-        "contributionCount": 0,
+        "contributionCount": 1,
         "weekday": 2
+      },
+      {
+        "date": "2026-12-30",
+        "contributionCount": 6,
+        "weekday": 3
       }
     ],
     "languageWeights": [
@@ -2168,10 +2168,10 @@
         ]
       },
       {
-        "weight": 29,
+        "weight": 30,
         "edges": [
           {
-            "size": 831709,
+            "size": 834862,
             "node": {
               "name": "TypeScript"
             }

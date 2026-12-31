@@ -23,12 +23,12 @@
     },
     {
       "year": 2026,
-      "count": 3066
+      "count": 3070
     }
   ],
   "oss": {
-    "opened": 123,
-    "merged": 121,
+    "opened": 125,
+    "merged": 122,
     "repoCount": 7,
     "top": [
       {
@@ -42,8 +42,8 @@
         "name": "ngahizie/bootcamp-FE",
         "url": "https://github.com/ngahizie/bootcamp-FE",
         "owner": "ngahizie",
-        "prs": 13,
-        "merged": 13
+        "prs": 15,
+        "merged": 14
       },
       {
         "name": "ngahizie/kantin-be",
@@ -139,32 +139,27 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-29"
+    "pushedAt": "2026-12-30"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
   "following": 19,
   "allTime": {
-    "contributions": 3141,
-    "commits": 5439,
-    "prs": 229,
+    "contributions": 3145,
+    "commits": 5441,
+    "prs": 231,
     "issues": 65,
     "reviews": 301,
     "restricted": 3443
   },
   "recent": {
-    "contributions": 3066,
-    "commits": 2716,
-    "prs": 123,
+    "contributions": 3070,
+    "commits": 2718,
+    "prs": 125,
     "issues": 44,
     "reviews": 157,
     "restricted": 1726,
     "days": [
-      {
-        "date": "2025-12-30",
-        "contributionCount": 0,
-        "weekday": 2
-      },
       {
         "date": "2025-12-31",
         "contributionCount": 0,
@@ -1987,8 +1982,13 @@
       },
       {
         "date": "2026-12-30",
-        "contributionCount": 6,
+        "contributionCount": 10,
         "weekday": 3
+      },
+      {
+        "date": "2026-12-31",
+        "contributionCount": 0,
+        "weekday": 4
       }
     ],
     "languageWeights": [
@@ -2139,6 +2139,35 @@
         ]
       },
       {
+        "weight": 32,
+        "edges": [
+          {
+            "size": 846638,
+            "node": {
+              "name": "TypeScript"
+            }
+          },
+          {
+            "size": 21301,
+            "node": {
+              "name": "JavaScript"
+            }
+          },
+          {
+            "size": 8370,
+            "node": {
+              "name": "CSS"
+            }
+          },
+          {
+            "size": 899,
+            "node": {
+              "name": "HTML"
+            }
+          }
+        ]
+      },
+      {
         "weight": 31,
         "edges": [
           {
@@ -2163,35 +2192,6 @@
             "size": 511,
             "node": {
               "name": "JavaScript"
-            }
-          }
-        ]
-      },
-      {
-        "weight": 30,
-        "edges": [
-          {
-            "size": 834862,
-            "node": {
-              "name": "TypeScript"
-            }
-          },
-          {
-            "size": 21301,
-            "node": {
-              "name": "JavaScript"
-            }
-          },
-          {
-            "size": 8370,
-            "node": {
-              "name": "CSS"
-            }
-          },
-          {
-            "size": 899,
-            "node": {
-              "name": "HTML"
             }
           }
         ]
@@ -2786,13 +2786,13 @@
             }
           },
           {
-            "size": 27220755,
+            "size": 27194542,
             "node": {
               "name": "C#"
             }
           },
           {
-            "size": 11457789,
+            "size": 11474773,
             "node": {
               "name": "C++"
             }

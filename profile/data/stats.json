@@ -24,6 +24,10 @@
     {
       "year": 2026,
       "count": 3070
+    },
+    {
+      "year": 2027,
+      "count": 0
     }
   ],
   "oss": {
@@ -139,7 +143,7 @@
     "name": "Derylfabiensyah",
     "url": "https://github.com/Derylfabiensyah/Derylfabiensyah",
     "description": null,
-    "pushedAt": "2026-12-30"
+    "pushedAt": "2026-12-31"
   },
   "createdAt": "2021-12-23T04:21:57Z",
   "followers": 12,
@@ -160,11 +164,6 @@
     "reviews": 157,
     "restricted": 1726,
     "days": [
-      {
-        "date": "2025-12-31",
-        "contributionCount": 0,
-        "weekday": 3
-      },
       {
         "date": "2026-01-01",
         "contributionCount": 0,
@@ -1989,6 +1988,11 @@
         "date": "2026-12-31",
         "contributionCount": 0,
         "weekday": 4
+      },
+      {
+        "date": "2027-01-01",
+        "contributionCount": 0,
+        "weekday": 5
       }
     ],
     "languageWeights": [
@@ -2792,7 +2796,7 @@
             }
           },
           {
-            "size": 11474773,
+            "size": 11479123,
             "node": {
               "name": "C++"
             }
